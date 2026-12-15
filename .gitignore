@@ -1,0 +1,8 @@
+node_modules/
+out/
+dist/
+.remotion/
+.env
+public/assets/
+__pycache__/
+*.pyc

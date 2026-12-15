@@ -1,0 +1,7 @@
+{
+  "remotion": {
+    "entrypoint": "examples/pirate_ship/index.ts",
+    "composition_id": "PirateShip",
+    "input_props": {}
+  }
+}
